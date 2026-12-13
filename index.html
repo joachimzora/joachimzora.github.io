@@ -1,0 +1,161 @@
+html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joachim Zora – Bücher &amp; Projekte</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #222222;
+      --muted: #555555;
+      --accent: #2c4a3e;
+      --border: #e2dfd7;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+    header h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.3rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+    header p {
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.8rem;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      font-weight: normal;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 3px;
+      margin-bottom: 0.8rem;
+    }
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      margin-bottom: 0.6rem;
+    }
+    p + p {
+      margin-top: 0.9rem;
+    }
+    .upcoming {
+      background-color: #f4f3ee;
+      border-style: dashed;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 1rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      section {
+        padding: 1.4rem 1.2rem;
+      }
+      header h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Joachim Zora</h1>
+      <p>Bücher zwischen Wissenschaft, Rätselspaß und Literatur</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Aktuelles Buchprojekt</h2>
+        <span class="badge">Unmittelbar vor der Veröffentlichung</span>
+        <h3>Geologie &amp; Paläontologie – Das große Suchrätsel-Buch</h3>
+        <p>
+          Von den chemischen Bausteinen der Erdkruste über Plattentektonik, Vulkanismus und 
+          Minerale bis hin zu den Fossilien der Erdgeschichte: Dieses Buch verbindet fundierte 
+          geowissenschaftliche Einführungstexte, übersichtliche Tabellen und Grafiken mit 100 
+          thematisch sortierten Worträtseln sowie einem ausführlichen Fachglossar.
+        </p>
+        <p>
+          Das Werk steht unmittelbar vor der Veröffentlichung. Informationen zur Bezugsmöglichkeit 
+          werden an dieser Stelle in Kürze ergänzt.
+        </p>
+      </section>
+
+      <section class="upcoming">
+        <h2>Weitere Bücher in Vorbereitung</h2>
+        <p>
+          Neben dem geowissenschaftlichen Rätselbuch befinden sich bereits weitere Buchprojekte 
+          aus unterschiedlichen Themenbereichen und Genres in Vorbereitung. Details zu den kommenden 
+          Veröffentlichungen folgen nach und nach auf dieser Seite.
+        </p>
+      </section>
+
+      <section>
+        <h2>Über den Autor</h2>
+        <p>
+          <strong>Joachim Zora</strong> schloss 1996 sein Studium als Diplom-Geologe an der 
+          Westfälischen Wilhelms-Universität Münster ab und lebt seither dauerhaft in Chile. 
+          Dort lehrt er unter anderem Geologie an der Päpstlichen Katholischen Universität von 
+          Valparaíso (PUCV) und arbeitet als Gutachter im Umweltbereich. Sein besonderes Interesse 
+          gilt dem geologischen Erbe (<em>Geopatrimonio</em>), zu dem er an der Universidad de 
+          Valparaíso seine Magisterarbeit über das Projekt <em>Geoparque Puchuncaví</em> verfasste. 
+          Mit seinen Büchern verbindet er langjährige Lehrerfahrung mit dem Wunsch, Wissen und 
+          Geschichten anschaulich zu vermitteln.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; Joachim Zora &middot; Alle Rechte vorbehalten
+    </footer>
+  </div>
+</body>
+</html>
